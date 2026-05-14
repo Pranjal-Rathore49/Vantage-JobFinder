@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Vantage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\services\\jobfetcherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\services\\jobfetcherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\vantage.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\vantage.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\Vantage\\Vantage.API\\Migrations\\20260131150735_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Vantage.API\\Migrations\\20260131150735_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|c:\\users\\asus\\vantage\\vantage.api\\migrations\\20260131151037_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F344D8F-986B-AF05-2716-80D1229A7863}|Vantage.API\\Vantage.API.csproj|solutionrelative:vantage.api\\migrations\\20260131151037_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\.gitignore",
+              "RelativeDocumentMoniker": "Vantage.API\\.gitignore",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\.gitignore",
+              "RelativeToolTip": "Vantage.API\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-14T15:49:39.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vantage.API.csproj",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Vantage.API.csproj",
+              "RelativeDocumentMoniker": "Vantage.API\\Vantage.API.csproj",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Vantage.API.csproj",
+              "RelativeToolTip": "Vantage.API\\Vantage.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T03:54:33.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JobsController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Controllers\\JobsController.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Controllers\\JobsController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Controllers\\JobsController.cs",
+              "RelativeToolTip": "Vantage.API\\Controllers\\JobsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvyMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:14:59.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260131150735_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Migrations\\20260131150735_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Migrations\\20260131150735_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Migrations\\20260131150735_InitialCreate.cs",
+              "RelativeToolTip": "Vantage.API\\Migrations\\20260131150735_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:07:35.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Job.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Models\\Job.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Models\\Job.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Models\\Job.cs",
+              "RelativeToolTip": "Vantage.API\\Models\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:07:06.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Models\\User.cs",
+              "RelativeToolTip": "Vantage.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:06:22.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Program.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Program.cs",
+              "RelativeToolTip": "Vantage.API\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T14:59:17.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Vantage.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T14:56:27.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JobFetcherService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Services\\JobFetcherService.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Services\\JobFetcherService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Services\\JobFetcherService.cs",
+              "RelativeToolTip": "Vantage.API\\Services\\JobFetcherService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwv00AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T04:11:23.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260131151037_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Migrations\\20260131151037_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Vantage.API\\Migrations\\20260131151037_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\Migrations\\20260131151037_InitialCreate.cs",
+              "RelativeToolTip": "Vantage.API\\Migrations\\20260131151037_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:10:37.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Vantage.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\Vantage\\Vantage.API\\appsettings.json",
+              "RelativeToolTip": "Vantage.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-31T14:58:37.947Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

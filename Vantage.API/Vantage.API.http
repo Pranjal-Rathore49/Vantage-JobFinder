@@ -1,0 +1,6 @@
+@Vantage.API_HostAddress = http://localhost:5261
+
+GET {{Vantage.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
